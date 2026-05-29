@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/MicrosoftAgentFramework/.vs/MicrosoftAgentFramework
+/MicrosoftAgentFramework/PersonalAgent/bin/Debug/net9.0
+/MicrosoftAgentFramework/PersonalAgent/obj
